@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fb;
+    color: #1e293b;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.header p {
+    color: #64748b;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0000000d;
+}
+
+.card h3 {
+    font-size: 15px;
+    margin-top: 0;
+}
+
+.income h2 {
+    color: #16a34a;
+}
+
+.expense h2 {
+    color: #dc2626;
+}
+
+.form-section,
+.history {
+    background: white;
+    padding: 24px;
+    margin-top: 24px;
+    border-radius: 12px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input,
+select,
+button {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#transactionList {
+    list-style: none;
+    padding: 0;
+}
+
+@media (max-width: 600px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+#transactionList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    margin-bottom: 10px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+#transactionList button {
+    background: #dc2626;
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+#transactionList button:hover {
+    background: #b91c1c;
+}
+
+#searchInput,
+#filterType,
+#filterCategory {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+#transactionList li p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+#transactionList li strong {
+    font-size: 16px;
+}
+
+@media (max-width: 600px) {
+    #transactionList li {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    #transactionList button {
+        width: 100%;
+    }
+}
